@@ -1,0 +1,23 @@
+{
+    "note":  "Search requests captured from the browser via CDP. Authorization headers were intentionally omitted.",
+    "requests":  [
+                     {
+                         "method":  "GET",
+                         "url":  "/api/tracks?page=1\u0026limit=5\u0026q=Accord",
+                         "status":  200,
+                         "timestamp":  "2026-11-28T15:53:53.834Z"
+                     },
+                     {
+                         "method":  "GET",
+                         "url":  "/api/tracks?page=1\u0026limit=5\u0026q=aucun-resultat-tp4",
+                         "status":  200,
+                         "timestamp":  "2026-11-28T15:53:54.927Z"
+                     },
+                     {
+                         "method":  "GET",
+                         "url":  "/api/tracks?page=1\u0026limit=5\u0026q=%5B",
+                         "status":  200,
+                         "timestamp":  "2026-11-28T15:53:55.905Z"
+                     }
+                 ]
+}
