@@ -164,7 +164,7 @@ Les pièces fournies pour préparer le travail sont regroupées dans `docs/consi
 
 ### Vérification de la copie dans le dossier officiel du cours
 
-Le projet a été copié dans `AngularM1_Miage_2026_2027_TP123-main/musique` sans reprendre l’ancien historique Git, le remote Raed, `backend/.env` ni les dépendances embarquées. À la demande de rendre les commits visibles, un nouvel historique local propre a ensuite été créé dans ce dossier : un commit pour l’application et un pour les consignes, le rapport IA et les preuves. Aucun remote GitHub n’y est configuré. Les vérifications ont été relancées depuis cette copie le 28 novembre 2026 :
+Le projet a été copié dans `AngularM1_Miage_2026_2027_TP123-main/musique` sans reprendre l’ancien historique Git ni le remote Raed, sans `backend/.env` ni les dépendances embarquées. À la demande de rendre les commits visibles, un historique local propre a été créé : un commit pour l’application et un pour les consignes, le rapport IA et les preuves. La branche `main` a ensuite été publiée sur [sybenmaad/Angular-M1](https://github.com/sybenmaad/Angular-M1). Les vérifications ont été relancées depuis cette copie le 28 novembre 2026 :
 
 - installation frontend avec `npm ci` : réussie; npm a signalé 16 vulnérabilités modérées dans l’arbre de dépendances, sans correctif automatique appliqué;
 - frontend `npm test -- --watch=false` : 4 tests réussis, 0 échec;
