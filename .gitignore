@@ -1,0 +1,8 @@
+﻿# Generated files and local secrets
+backend/.env
+backend/node_modules/
+backend/uploads/
+frontend/node_modules/
+frontend/.angular/
+frontend/dist/
+frontend/coverage/

@@ -1,0 +1,13 @@
+:host { display: block; min-height: 100vh; }
+.topbar { height: 78px; display: flex; align-items: center; justify-content: space-between; padding: 0 clamp(20px, 6vw, 96px); border-bottom: 1px solid #e9e5de; background: rgba(250,249,246,.94); }
+.brand { display: inline-flex; gap: 10px; align-items: center; color: #17251e; text-decoration: none; font-weight: 850; letter-spacing: .14em; font-size: 15px; }
+.brand-mark { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 11px; background: #d9f27b; color: #213222; font-size: 22px; }
+.brand-dot { color: #82a333; }
+nav { display: flex; gap: 26px; align-items: center; }
+nav a, .nav-logout { color: #5c645d; font: inherit; font-size: 14px; text-decoration: none; background: none; border: 0; cursor: pointer; }
+nav a.active, nav a:hover, .nav-logout:hover { color: #17251e; }
+nav .nav-cta { background: #17251e; color: #f7f6f0; border-radius: 999px; padding: 11px 18px; }
+nav .nav-cta:hover { color: white; background: #30493a; }
+main { min-height: calc(100vh - 142px); }
+footer { padding: 22px; text-align: center; color: #8c918a; font-size: 12px; letter-spacing: .04em; }
+@media (max-width: 600px) { .topbar { height: 68px; padding-inline: 16px; } nav { gap: 13px; } nav a, .nav-logout { font-size: 12px; } }
